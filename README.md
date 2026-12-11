@@ -1,2 +1,4 @@
 # TravelGo
-journy bookings
+Journey bookings
+
+[Open TravelGo login](login.html)
